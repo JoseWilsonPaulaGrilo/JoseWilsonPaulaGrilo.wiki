@@ -1,1 +1,3 @@
 # Barra Lateral
+
+Informações
